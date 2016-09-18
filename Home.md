@@ -2,7 +2,7 @@
 
 ### **Team Members -**
 
-Amol Bhagwat
-Laxmi Bhavani Malkareddy
-Prajna Cheryl Peters
-Sneha Tilak
+1. Amol Bhagwat
+2. Laxmi Bhavani Malkareddy
+3. Prajna Cheryl Peters
+4. Sneha Tilak
