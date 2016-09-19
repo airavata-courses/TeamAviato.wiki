@@ -1,6 +1,6 @@
-Microservice A - Registry
-Microservice B - Data Ingestor
-Microservice C - Storm Detection
-Microservice D - Storm Clustering
-Microservice E - Forecast Trigger
-Microservice F - Run Weather Forecast
+1. Microservice A - Registry
+2. Microservice B - Data Ingestor
+3. Microservice C - Storm Detection
+4. Microservice D - Storm Clustering
+5. Microservice E - Forecast Trigger
+6. Microservice F - Run Weather Forecast
