@@ -1,17 +1,17 @@
 User Interface -
 > The UI, being the end point to the system, accepts the Station, Date and Time from the user and passes it on to the Data Ingestor. It also displays the output generated. Another functionality of the UI is to allow the user to query the database for his or her previous logs (which is done using the Registry microservice).
-Technology Used - MEAN Stack with necessary Node packages
+The UI is served by the Gateway, using Express, Pug(Jade), and a few other Node packages.
 Used [Hackathon Starter](https://github.com/sahat/hackathon-starter) as a boilerplate for this part of the project
 
 API Gateway - 
 > This is an interface between the UI and the microservices. It is used to invoke the appropriate microservices and receive response statuses from them and perform any error handling which is then displayed on the UI.
-Technology Used - MEAN Stack with necessary Node packages
+Technologies used: Node, Express, MongoDB, Passport.js and other neccessary packages. 
 Used [Hackathon Starter](https://github.com/sahat/hackathon-starter) as a boilerplate for this part of the project
 
 Microservices:
 
 1. Microservice A - Registry
-> This microservice is used to communicate with the database. We have implemented a database to store logs. Every microservice sends its logs to the registry which later commits it to the database. Also, the registry can retrieve a list of user logs from the database.
+> This microservice is used to communicate with the database. We have implemented a database to store logs. Every microservice sends its logs to the registry which later commits it to the database. Also, the registry can can retrieve a list of user logs from the database.
 Technology Used - Java (REST, JAX-RS)
 Database Used - MySQL
 
