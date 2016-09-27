@@ -11,7 +11,7 @@ Used [Hackathon Starter](https://github.com/sahat/hackathon-starter) as a boiler
 Microservices:
 
 1. Microservice A - Registry
-> This microservice is used to communicate with the database. We have implemented a database to store logs. Every microservice sends its logs to the registry which later commits it to the database. Also, the registry can can retrieve a list of user logs from the database.
+> This microservice is used to communicate with the database. We have implemented a database to store logs. Every microservice sends its logs to the registry which later commits it to the database. Also, the registry can retrieve a list of user logs from the database.
 Technology Used - Java (REST, JAX-RS)
 Database Used - MySQL
 
