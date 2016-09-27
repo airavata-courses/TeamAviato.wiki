@@ -8,7 +8,7 @@ API Gateway -
 Technologies used: Node, Express, MongoDB, Passport.js and other neccessary packages. 
 Used [Hackathon Starter](https://github.com/sahat/hackathon-starter) as a boilerplate for this part of the project
 
-Microservices:
+Microservices Implemented:
 
 1. Microservice A - Registry
 > This microservice is used to communicate with the database. We have implemented a database to store logs. Every microservice sends its logs to the registry which later commits it to the database. Also, the registry can can retrieve a list of user logs from the database.
