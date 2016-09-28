@@ -1,4 +1,4 @@
-## **Welcome to the Team Aviato wiki!**
+## **Welcome to the Team Aviato Wiki!**
 
 ### **Team Members -**
 
