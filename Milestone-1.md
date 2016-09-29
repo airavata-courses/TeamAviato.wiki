@@ -35,6 +35,7 @@ Technology Used - Python (Flask)
 > This microservice will generate dummy forecast outputs which are then displayed on the UI.
 Technology Used - Python (Flask)
 
+
 CI/CD Instructions -
 ==============================
 
