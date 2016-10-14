@@ -4,7 +4,7 @@
 
 The objective of this project is to develop a weather predictor based on a science gateway architecture. The functionalities are implemented using microservices in a distributed environment. 
 
-Languages Used - Java and Python, Node.js
+Languages Used - Java, Python and Node.js
 
 ### **Team Members -**
 
