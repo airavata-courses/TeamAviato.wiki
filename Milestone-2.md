@@ -3,7 +3,7 @@
 
 2. Containerization
 > We have containerized each of the services (except for registry). The tool used is Docker. The Dockerfile contains the instructions for creating the container. We have updated Travis CI and Script files to build the docker image when ever the service is built and deployed. Once the docker image is built, it created the containers. The Data Ingestor docker image is created on Docker Hub and pulled when ever required -
-[Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/). The other images are built on the EC2 instance itself.
+[Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/). The other images are built on the EC2 instance itself.The docker containers of the three services i.e storm detector, storm clustering and forecast trigger communicate with each other using docker network which acts like a bridge between the 3 containers.In this network the containers are assigned static ip adresses, which makes it easier for one container to identify the others.
 
 3. Multilevel Testing
 > For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services).  For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs are included in the respective release branches).
