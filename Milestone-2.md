@@ -1,42 +1,45 @@
 1. Security
 > The system implements authentication primarily via a user's email address. Another way a user can login is directly via his/her Google account. If a user has already signed up via email, then he/she has to first log in and link that email as his/her Google account.
 
-2. Multilevel Testing
-> For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services)
-> For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs of which can be found in the next section)
-
-Test URLs:
-
-1. Gateway
->
- 
-2. Registry -
->
-
-3. Data Ingestor - 
-> [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url)
-
-4. Storm Detector -
->
-
-5. Storm Clustering - 
->
-
-6. Forecast Trigger -
->
-
-7. Run Forecast -
->
-
-3. Charts
->
-
-4. Containerization
+2. Containerization
 > We have containerized each of the services (except for registry). The tool used is Docker.
 > The Dockerfile contains the instructions for creating the container.
 > We have updated Travis CI and Script files to build the docker image when ever the service is built and deployed.
 > Once the docker image is built, it created the containers.
-
 > The Data Ingestor docker image is created on Docker Hub and pulled when ever required.
 [Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/)
 > The other images are built on the EC2 instance itself.
+
+3. Multilevel Testing
+> For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services)
+> For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs of which can be found in the next section)
+
+URLs:
+
+1. Gateway -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000)
+> Test:
+ 
+2. Registry -
+> Development: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log)
+> Test:
+
+3. Data Ingestor -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/webapi/service/url)
+> Test: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url)
+
+4. Storm Detector -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/stormdetector/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/stormdetector/v1/service)
+> Test:
+
+5. Storm Clustering - 
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service)
+> Test:
+
+6. Forecast Trigger -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/forecasttrigger/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/forecasttrigger/v1/service)
+> Test:
+
+7. Run Forecast -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service)
+> Test:
