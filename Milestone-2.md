@@ -6,8 +6,8 @@
 > The Dockerfile contains the instructions for creating the container.
 > We have updated Travis CI and Script files to build the docker image when ever the service is built and deployed.
 > Once the docker image is built, it created the containers.
-> The Data Ingestor docker image is created on Docker Hub and pulled when ever required.
-[Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/)
+> The Data Ingestor docker image is created on Docker Hub and pulled when ever required -
+[Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/).
 > The other images are built on the EC2 instance itself.
 
 3. Multilevel Testing
