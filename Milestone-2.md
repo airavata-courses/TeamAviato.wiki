@@ -7,15 +7,29 @@
 
 Test URLs:
 
-1 Gateway - 
-2 Registry -
-3 Data Ingestor - [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url)
-4 Storm Detector -
-5 Storm Clustering - 
-6 Forecast Trigger -
-7 Run Forecast -
+1. Gateway
+>
+ 
+2. Registry -
+>
+
+3. Data Ingestor - 
+> [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url)
+
+4. Storm Detector -
+>
+
+5. Storm Clustering - 
+>
+
+6. Forecast Trigger -
+>
+
+7. Run Forecast -
+>
 
 3. Charts
+>
 
 4. Containerization
 > We have containerized each of the services (except for registry). The tool used is Docker.
