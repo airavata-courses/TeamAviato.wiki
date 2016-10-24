@@ -1,4 +1,4 @@
-1. Security
+1. Security (OAuth)
 > The system implements authentication primarily via a user's email address. Another way a user can login is directly via his/her Google account. If a user has already signed up via email, then he/she has to first log in and link that email as his/her Google account.
 
 2. Containerization
@@ -43,3 +43,17 @@ URLs:
 7. Run Forecast -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service)
 > Test:
+
+
+CI/CD Instructions -
+==============================
+
+Prerequisite - MySQL is installed in the EC2 instance.
+
+* Each one of the microservices (Registry, Data Ingestor, Storm Detector, Storm Clustering, Forecast Trigger, Run Weather Forecast) is created in a seperate release branch in our repository (TeamAviato - https://github.com/airavata-courses/TeamAviato). 
+* We have used Travis CI to continuously integrate and Amazon AWS to continuously deploy the changes made to the system.
+* Each release branch has a .travis.yml and appspec.yml file which provide build instructions along with deploy instructions.
+* We have containerized all the services (except for Registry) and the Dockerfile with the instructions can be found in each of the release branches. 
+* Every commit will trigger the Travis CI build. Create a TryDeploy.txt file under each branch to initiate the Travis CI/AWS Code Deploy.
+* The artifacts (zip files) will be uploaded to the S3 bucket and deployed to the EC2 instance. The Docker images and containers will be created.
+* Once deployed, one can test the services by opening a browser with the Gateway URL mentioned above. If the user doesn't already have an account, he or she may choose to create an account or login using their Google credentials (OAuth). After login, by entering the required Station Name, Date and Time, the user can run the Weather Forecast. After all the services are executed, the output will then be generated on the UI. The user may also check his or her log history by clicking on the appropriate tab on the UI.
