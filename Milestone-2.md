@@ -8,11 +8,13 @@
 3. Multilevel Testing
 > For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services).  For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs of which can be found in the next section)
 
+***
+
 URLs:
 
-> Gateway -
-1. Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000)
-2. Test:
+1. Gateway -
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:4000)
+> Test:
  
 2. Registry -
 > Development: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log)
@@ -38,6 +40,7 @@ URLs:
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service)
 > Test:
 
+***
 
 CI/CD Instructions -
 ==============================
