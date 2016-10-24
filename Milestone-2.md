@@ -6,7 +6,7 @@
 [Data Ingestor Docker Hub Image](https://hub.docker.com/r/tilaks/dataingestor/). The other images are built on the EC2 instance itself.
 
 3. Multilevel Testing
-> For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services).  For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs of which can be found in the next section)
+> For Unit Testing, we have followed Test Driven Development (JUnit for Java services and Nosetests for Python services).  For Acceptance Testing and Capacity Testing, we have used the SOAP UI tool (graphs are included in the respective release branches).
 
 ***
 
