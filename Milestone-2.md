@@ -18,7 +18,7 @@ URLs:
  
 2. Registry -
 > Development: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/)
-> Test:
+> Test: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registrytest/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registrytest/)
 
 3. Data Ingestor -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/)
