@@ -29,7 +29,7 @@ URLs:
 > Test:
 
 5. Storm Clustering - 
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service/kml)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service/kml](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service/kml)
 > Test:
 
 6. Forecast Trigger -
