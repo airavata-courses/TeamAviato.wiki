@@ -26,19 +26,19 @@ URLs:
 
 4. Storm Detector -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/)
-> Test:
+> Test: http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9500/stormdetector/v1/service
 
 5. Storm Clustering - 
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/)
-> Test:
+> Test: http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:41000/stormclustering/v1/service/kml
 
 6. Forecast Trigger -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/)
-> Test:
+> Test: http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:42000/forecasttrigger/v1/service/trigger
 
 7. Run Forecast -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/)
-> Test:
+> Test: http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9050/runforecast/v1/service
 
 ***
 
