@@ -17,27 +17,27 @@ URLs:
 > Test:
  
 2. Registry -
-> Development: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/v1/service/log)
+> Development: [ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8080/registry/)
 > Test:
 
 3. Data Ingestor -
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/webapi/service/url)
-> Test: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/webapi/service/url)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9000/dataingestor/)
+> Test: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:11000/dataingestor/)
 
 4. Storm Detector -
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/stormdetector/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/stormdetector/v1/service)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8000/)
 > Test:
 
 5. Storm Clustering - 
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service/kml](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/stormclustering/v1/service/kml)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:31000/)
 > Test:
 
 6. Forecast Trigger -
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/forecasttrigger/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/forecasttrigger/v1/service)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:32000/)
 > Test:
 
 7. Run Forecast -
-> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/runforecast/v1/service)
+> Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/)
 > Test:
 
 ***
