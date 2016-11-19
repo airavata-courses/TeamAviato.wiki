@@ -1,5 +1,5 @@
 1. Load Balancing
-> For this, we first created multiple instances and deployed our micro-services in each of the instances. We have used Apache Zookeeper to route the requests to the services present in the instances in a Round Robin fashion. Apache Zookeeper, if not present on the instance is installed during deployment (from the before-install.sh script). Every time we deploy a micro-service, it registers itself on to the Zookeeper server. We have created a new micro-service to delegate or route the incoming requests to the respective service end points. This router is invoked by the gateway which then receives the URL to send the request to. 
+> For this, we first created multiple instances and deployed our micro-services in each of the instances. We have used Apache Zookeeper to route the requests to the services present in the instances in a Round Robin fashion. Apache Zookeeper, if not present on the instance is installed during deployment (from the before-install.sh script). Every time we deploy a micro-service, it registers itself on to the Zookeeper server as an Ephemeral Node. We have created a new micro-service to delegate or route the incoming requests to the respective service end points. This router is invoked by the gateway which then receives the URL to send the request to. 
 
 2. Fault Tolerance
 > Each of the instance has its own Zookeeper server which makes a note of the other two Zookeeper servers. Thus, it knows when a container or an instance goes down and does not route any requests to the failed component. Once the container comes back up, the service registers itself on the respective Zookeeper server and the other Zookeeper servers get to know about this.
@@ -8,7 +8,42 @@
 CI/CD Instructions -
 ==============================
 
-Prerequisite - MySQL and Mongo are installed in the EC2 instance.
+Prerequisite - MySQL is installed in the Oregon EC2 instance.
+Steps:
+
+    #Check if MySQL is already installed
+    rpm -qa | grep mysql
+
+    if [ "$?" -ne 0 ]; then
+        echo 'Installing MySQL...'
+        sudo yum install -y mysql mysql-server
+
+        echo 'Change directory to that of MySQL'
+        cd /etc/rc.d/init.d/
+        sudo service mysqld status
+        sudo service mysqld start
+	
+        #Check if MySQL is already installed
+        rpm -qa | grep mysql
+    fi
+
+    mysql -u root -p
+    echo 'root'
+
+    #Drop existing database
+    echo 'DROP DATABASE IF EXISTS registry;'
+
+    #Create database
+    echo 'CREATE DATABASE IF NOT EXISTS registry;'
+
+    #Use database
+    echo 'use registry;'
+
+    #Create table
+    echo 'CREATE TABLE logservice(timestamp VARCHAR(45) NOT NULL,requestid TINYTEXT NOT NULL,username VARCHAR(45) NOT NULL,servicename VARCHAR(45) NOT NULL,description MEDIUMTEXT NOT NULL,PRIMARY KEY (timestamp));'
+
+    #Exit from database
+    echo 'exit;'
 
 * Each one of the micro-services (Gateway, Route Manager, Registry, Data Ingestor, Storm Detector, Storm Clustering, Forecast Trigger, Run Weather Forecast) is created in a seperate branch under master in our repository (TeamAviato - https://github.com/airavata-courses/TeamAviato). 
 * We have used Travis CI to continuously integrate and Amazon AWS to continuously deploy the changes made to the system.
