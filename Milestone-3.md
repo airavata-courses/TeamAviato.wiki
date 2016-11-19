@@ -6,7 +6,7 @@
 
 To test the Fault Tolerance feature, we can stop any of the containers on one of the instances.
 
-SSH into _ec2-user@ec2-52-15-40-136.us-east-2.compute.amazonaws.com_ and execute the following command - 
+SSH into _ec2-user@ec2-52-15-57-97.us-east-2.compute.amazonaws.com_ and execute the following command - 
 
     sudo docker stop api-di
 
