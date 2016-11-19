@@ -2,13 +2,20 @@
 > For this, we first created multiple instances and deployed our micro-services in each of the instances. We have used Apache Zookeeper to route the requests to the services present in the instances in a Round Robin fashion. Apache Zookeeper, if not present on the instance is installed during deployment (from the before-install.sh script). Every time we deploy a micro-service, it registers itself on to the Zookeeper server as an Ephemeral Node. We have created a new micro-service to delegate or route the incoming requests to the respective service end points. This router is invoked by the gateway which then receives the URL to send the request to. 
 
 2. Fault Tolerance
-> Each of the instance has its own Zookeeper server which makes a note of the other two Zookeeper servers. Thus, it knows when a container or an instance goes down and does not route any requests to the failed component. Once the container comes back up, the service registers itself on the respective Zookeeper server and the other Zookeeper servers get to know about this.
+> Each of the instance has its own Zookeeper server which makes a note of the other two Zookeeper servers. Thus, it knows when a container or an instance goes down and does not route any requests to the failed component. Once the container comes back up, the service registers itself on the respective Zookeeper server and the other Zookeeper servers get to know about this. To test this feature, we can stop any of the containers on one of the instances.
+
+SSH into _ec2-user@ec2-52-15-40-136.us-east-2.compute.amazonaws.com_ and execute the following command - 
+
+    sudo docker stop api-di
+
+Now, if we open the Browser and try to hit the service, it should work as the service is still running on the other two instances (Zookeeper servers)
 
 
 CI/CD Instructions -
 ==============================
 
 Prerequisite - MySQL is installed in the Oregon EC2 instance.
+
 Steps:
 
     #Check if MySQL is already installed
