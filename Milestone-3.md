@@ -3,7 +3,6 @@
 
 2. Fault Tolerance
 > Each of the instance has its own Zookeeper server which makes a note of the other two Zookeeper servers. Thus, it knows when a container or an instance goes down and does not route any requests to the failed component. Once the container comes back up, the service registers itself on the respective Zookeeper server and the other Zookeeper servers get to know about this. To test this feature, we can stop any of the containers on one of the instances.
-
 SSH into _ec2-user@ec2-52-15-40-136.us-east-2.compute.amazonaws.com_ and execute the following command - 
 
     sudo docker stop api-di
