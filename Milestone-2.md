@@ -1,5 +1,6 @@
 1. Security (OAuth)
 > The system implements authentication primarily via a user's email address. Another way a user can login is directly via his/her Google account. If a user has already signed up via email, then he/she has to first log in and link that email as his/her Google account.
+OAuth is implemented with the Passport library (http://passportjs.org/). The two authentication mechanisms used are: passport-local, and passport-google-oauth. The passport library acts as a middleware, which is called when there's a request for a path that requires authentication. Only if the middleware authenticates the request, the controller corresponding to the required view is called.
 
 2. Containerization
 > We have containerized each of the services (except for registry). The tool used is Docker. The Dockerfile contains the instructions for creating the container. We have updated Travis CI and Script files to build the docker image when ever the service is built and deployed. Once the docker image is built, it created the containers. The Data Ingestor docker image is created on Docker Hub and pulled when ever required -
