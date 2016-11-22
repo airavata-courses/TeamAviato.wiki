@@ -1,6 +1,7 @@
 1. Load Balancing
 > For this, we first created multiple instances and deployed our micro-services in each of the instances. We have used Apache Zookeeper to route the requests to the services present in the instances in a Round Robin fashion. Apache Zookeeper, if not present on the instance is installed during deployment (from the before-install.sh script). Every time we deploy a micro-service, it registers itself on to the Zookeeper server as an Ephemeral Node. We have created a new micro-service to delegate or route the incoming requests to the respective service end points. This router is invoked by the gateway which then receives the URL to send the request to. Zookeeper installation steps:
 
+
 	echo 'check if Zookeeper is installed'
 	install_dir="/usr/local"
 	dir="/usr/local/zookeeper-3.4.8"
