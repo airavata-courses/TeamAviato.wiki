@@ -3,7 +3,7 @@
 
 Zookeeper installation steps:
 
-        echo 'check if Zookeeper is installed'
+	echo 'check if Zookeeper is installed'
 	install_dir="/usr/local"
 	dir="/usr/local/zookeeper-3.4.8"
 	if [ ! -d "$dir" ] ; then
