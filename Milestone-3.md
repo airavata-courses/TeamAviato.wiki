@@ -12,6 +12,8 @@ SSH into _ec2-user@ec2-52-15-57-97.us-east-2.compute.amazonaws.com_ and execute 
 
 Now, if we open the Browser and try to hit the service, it should work as the service is still running on the other two instances (Zookeeper servers)
 
+Load Test Results are available [here](https://github.com/airavata-courses/TeamAviato/tree/M3-Capacity-Test-Results).
+
 
 CI/CD Instructions -
 ==============================
