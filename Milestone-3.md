@@ -12,6 +12,8 @@ SSH into _ec2-user@ec2-52-15-57-97.us-east-2.compute.amazonaws.com_ and execute 
 
 Now, if we open the Browser and try to hit the service, it should work as the service is still running on the other two instances (Zookeeper servers)
 
+In our architecture, the API Gateway microservice is highly available. However, it is a single point of failure. Gateway can be accessed at http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/ .
+
 Load Test Results are available [here](https://github.com/airavata-courses/TeamAviato/tree/M3-Capacity-Test-Results).
 
 
