@@ -11,8 +11,8 @@ We have modified our Data Ingestor JAVA micro service in order to submit a Job t
 
 The details passed to the MESOS master node for Job creation -
 
-1. Role : ‘team-aviato’
-2. Environment : ‘devel’
+1. Role: ‘team-aviato’
+2. Environment: ‘devel’
 4. CPU: 0.2
 5. RAM: 400 MB
 6. DISK: 400 MB
