@@ -8,3 +8,11 @@ Reference - [https://github.com/gouravshenoy/airavata/tree/aurora-thrift-client/
 There is a MESOS master node which manager two MESOS slave nodes. Each of these nodes run as dockers. A ZOOKEEPER decides on which slave gets the job creation.
 
 We have modified our Data Ingestor JAVA micro service in order to submit a Job to the MESOS Cluster. We run a couple of **_docker run_** commands as processes and pass them to the Apache AURORA client for Job creation. We also have a method to retrieve the details of the Job such as the status and files created on the node. We can also monitor the status of the Job on the MESOS master's Scheduler.
+
+The details passed to the MESOS master node whic=le Job creation -
+
+1. Role : ‘team-aviato’
+2. Environment : ‘devel’
+4. CPU: 0.2
+5. RAM: 400 MB
+6. DISK: 400 MB
