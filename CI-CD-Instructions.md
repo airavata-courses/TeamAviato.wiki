@@ -48,3 +48,6 @@ Steps:
 
     #Exit from database
     echo 'exit;'
+
+
+> For the ensemble, we must manually create myid files with the number label (1, 2 or 3) of the Zookeeper server under the /var/lib/zookeeper (given while installing zookeeper) directory.
