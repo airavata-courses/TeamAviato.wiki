@@ -34,5 +34,3 @@ URLs:
 7. Run Forecast -
 > Development: [http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/](http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:8050/)
 > Test: http://ec2-35-160-243-251.us-west-2.compute.amazonaws.com:9050/runforecast/v1/service
-
-Prerequisite - MySQL is installed in the EC2 instance.
