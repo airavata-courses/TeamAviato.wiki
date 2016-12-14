@@ -7,12 +7,14 @@ Reference - [https://github.com/gouravshenoy/airavata/tree/aurora-thrift-client/
 
 There is a MESOS master node which manager two MESOS slave nodes. Each of these nodes run as dockers. A ZOOKEEPER decides on which slave gets the job creation.
 
-We have modified our Data Ingestor JAVA micro service in order to submit a Job to the MESOS Cluster. We run a couple of **_docker run_** commands as processes and pass them to the Apache AURORA client for Job creation. We also have a method to retrieve the details of the Job such as the status and files created on the node. We can also monitor the status of the Job on the MESOS master's Scheduler.
+We have modified our Data Ingestor JAVA micro service in order to submit a Job to the MESOS Cluster. We run a couple of **_docker run_** commands as processes and pass them to the Apache AURORA client for Job creation. We also have a method to retrieve the details of the Job such as the status and files created on the node. We can also monitor the status of the Job on the MESOS master's Scheduler. Also, we must retrieve a file (.gif) from the MESOS slave node on which the Job is created.
 
-The details passed to the MESOS master node whic=le Job creation -
+The details passed to the MESOS master node for Job creation -
 
 1. Role : ‘team-aviato’
 2. Environment : ‘devel’
 4. CPU: 0.2
 5. RAM: 400 MB
 6. DISK: 400 MB
+
+> Once you Login on [http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/](http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/), you can enter the Station Name, Date and Time to trigger the Job creation. The Job Creation Successful/Unsuccessful message pops up at the top. One can check the status of the Job created by clicking on the JOBS Tab on the top of the page. Once Completed, the .gif file's link is displayed on the UI and you can view the same. Following is a screenshot of the successfully retrieved .gif file -
