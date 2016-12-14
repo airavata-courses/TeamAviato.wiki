@@ -4,18 +4,6 @@
 2. Fault Tolerance
 > Each of the instance has its own Zookeeper server which makes a note of the other two Zookeeper servers. Thus, it knows when a container or an instance goes down and does not route any requests to the failed component. Once the container comes back up, the service registers itself on the respective Zookeeper server and the other Zookeeper servers get to know about this. 
 
-To test the Fault Tolerance feature, we can stop any of the containers on one of the instances.
-
-SSH into _ec2-user@ec2-52-15-57-97.us-east-2.compute.amazonaws.com_ and execute the following command - 
-
-    sudo docker stop api-di
-
-Now, if we open the Browser and try to hit the service, it should work as the service is still running on the other two instances (Zookeeper servers)
-
-In our architecture, the API Gateway microservice is highly available. However, it is a single point of failure. Gateway can be accessed at http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/ .
-
-Load Test Results are available [here](https://github.com/airavata-courses/TeamAviato/tree/M3-Capacity-Test-Results).
-
 Zookeeper installation steps:
 
 	echo 'check if Zookeeper is installed'
@@ -42,3 +30,15 @@ Zookeeper installation steps:
 	cd "$dir/bin"
 	./zkServer.sh stop
 	./zkServer.sh start
+
+To test the Fault Tolerance feature, we can stop any of the containers on one of the instances.
+
+SSH into _ec2-user@ec2-52-15-57-97.us-east-2.compute.amazonaws.com_ and execute the following command - 
+
+    sudo docker stop api-di
+
+Now, if we open the Browser and try to hit the service, it should work as the service is still running on the other two instances (Zookeeper servers)
+
+In our architecture, the API Gateway microservice is highly available. However, it is a single point of failure. Gateway can be accessed at http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/ .
+
+Load Test Results are available [here](https://github.com/airavata-courses/TeamAviato/tree/M3-Capacity-Test-Results).
