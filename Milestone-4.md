@@ -18,3 +18,4 @@ The details passed to the MESOS master node for Job creation -
 6. DISK: 400 MB
 
 > Once you Login to [http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/](http://ec2-35-164-24-104.us-west-2.compute.amazonaws.com:4000/), you can enter the Station Name, Date and Time to trigger the Job creation. The Job Creation Successful/Unsuccessful message pops up at the top. One can check the status of the Job created by clicking on the JOBS Tab on the top of the page. Once Completed, the .gif file's link is displayed on the UI and you can view the same. Following is a screenshot of the successfully retrieved .gif file -
+![Screenshot](file:///C:/Users/Sneha/Documents/Fall%202016%20Courses/Science%20Gateway/Job_Screenshot.png)
