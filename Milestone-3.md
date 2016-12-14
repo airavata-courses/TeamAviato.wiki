@@ -16,48 +16,6 @@ In our architecture, the API Gateway microservice is highly available. However, 
 
 Load Test Results are available [here](https://github.com/airavata-courses/TeamAviato/tree/M3-Capacity-Test-Results).
 
-Prerequisite - 
-
-> MySQL is installed in the Oregon EC2 instance.
-
-Steps:
-
-    #Check if MySQL is already installed
-    rpm -qa | grep mysql
-
-    if [ "$?" -ne 0 ]; then
-        echo 'Installing MySQL...'
-        sudo yum install -y mysql mysql-server
-
-        echo 'Change directory to that of MySQL'
-        cd /etc/rc.d/init.d/
-        sudo service mysqld status
-        sudo service mysqld start
-	
-        #Check if MySQL is already installed
-        rpm -qa | grep mysql
-    fi
-
-    mysql -u root -p
-    echo 'root'
-
-    #Drop existing database
-    echo 'DROP DATABASE IF EXISTS registry;'
-
-    #Create database
-    echo 'CREATE DATABASE IF NOT EXISTS registry;'
-
-    #Use database
-    echo 'use registry;'
-
-    #Create table
-    echo 'CREATE TABLE logservice(timestamp VARCHAR(45) NOT NULL,requestid TINYTEXT NOT NULL,username VARCHAR(45) NOT NULL,servicename VARCHAR(45) NOT NULL,description MEDIUMTEXT NOT NULL,PRIMARY KEY (timestamp));'
-
-    #Exit from database
-    echo 'exit;'
-
-> For the ensemble, we must manually create myid files with the number label (1, 2 or 3) of the Zookeeper server under the /var/lib/zookeeper (given while installing zookeeper) directory.
-
 Zookeeper installation steps:
 
 	echo 'check if Zookeeper is installed'
