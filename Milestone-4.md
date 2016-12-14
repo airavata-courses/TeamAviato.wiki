@@ -5,7 +5,7 @@ Reference - [https://github.com/gouravshenoy/airavata/tree/aurora-thrift-client/
 
 > The status of the submitted job can be PENDING, ASSIGNED, STARTING, RUNNING, FINISHED, FAILED. The JOBS page on the UI will display a list of jobs submitted by the User and their corresponding statuses. If a job fails for some reason, there is a provision for the User to re-submit the job.
 
-There is a MESOS master node which manager two MESOS slave nodes. Each of these nodes run as dockers. A ZOOKEEPER decides on which slave gets the job creation.
+There is a MESOS master node which manager two MESOS slave nodes. Each of these nodes run as dockers. The ZOOKEEPER decides on which slave gets the job creation.
 
 We have modified our Data Ingestor JAVA micro service in order to submit a Job to the MESOS Cluster. We run a couple of **_docker run_** commands as processes and pass them to the Apache AURORA client for Job creation. We also have a method to retrieve the details of the Job such as the status and files created on the node. We can also monitor the status of the Job on the MESOS master's Scheduler. Also, we must retrieve a file (.gif) from the MESOS slave node on which the Job is created.
 
